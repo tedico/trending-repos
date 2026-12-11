@@ -1,32 +1,32 @@
 # Trending repos
 
-The top 100 GitHub repositories by stars gained in the last seven days, refreshed daily. Updated 2026-12-10.
+The top 100 GitHub repositories by stars gained in the last seven days, refreshed daily. Updated 2026-12-11.
 Data: `data/YYYY/YYYY-MM-DD.json` (public GitHub metadata only). Videos: "Trending repos, explained" by Rue Athena.
 
 | # | Repository | Stars this week | Total | Language | days in top 100 (last 30) |
 |---|---|---|---|---|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 13,426 | 172,066 | TypeScript | 30 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | 4,973 | 495,455 | TypeScript | 30 |
-| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | 3,646 | 344,216 | Shell | 30 |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 3,637 | 320,696 | JavaScript | 30 |
-| 5 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 3,460 | 138,562 |  | 9 |
-| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 3,394 | 107,306 | JavaScript | 30 |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 2,882 | 208,342 | JavaScript | 8 |
-| 8 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 2,599 | 162,082 | Python | 30 |
-| 9 | [obra/superpowers](https://github.com/obra/superpowers) | 2,553 | 335,855 | Shell | 13 |
-| 10 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 2,305 | 124,884 | Rust | 30 |
-| 11 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 2,188 | 96,786 | JavaScript | 1 |
-| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 1,961 | 159,403 | Python | 30 |
-| 13 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 1,959 | 125,569 | Python | 29 |
-| 14 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 1,949 | 98,256 | TypeScript | 7 |
-| 15 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 1,866 | 119,257 | Python | 20 |
-| 16 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 1,859 | 127,888 | JavaScript | 22 |
-| 17 | [anthropics/skills](https://github.com/anthropics/skills) | 1,837 | 206,634 | Python | 20 |
-| 18 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 1,836 | 293,025 | TypeScript | 30 |
-| 19 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 1,680 | 218,887 | TypeScript | 30 |
-| 20 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 1,555 | 270,015 | Python | 30 |
-| 21 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 1,431 | 344,940 |  | 27 |
-| 22 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 1,257 | 214,432 | Python | 26 |
-| 23 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 1,133 | 120,876 | TypeScript | 30 |
-| 24 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 1,107 | 232,246 | TypeScript | 30 |
-| 25 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 1,089 | 198,791 | Go | 30 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 15,862 | 174,474 | TypeScript | 30 |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 6,041 | 96,385 | TypeScript | 1 |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 5,742 | 496,179 | TypeScript | 30 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 4,163 | 344,708 | Shell | 30 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 4,033 | 321,065 | JavaScript | 30 |
+| 6 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 3,837 | 138,927 |  | 10 |
+| 7 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 3,785 | 107,687 | JavaScript | 30 |
+| 8 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 3,327 | 208,764 | JavaScript | 9 |
+| 9 | [obra/superpowers](https://github.com/obra/superpowers) | 2,907 | 336,184 | Shell | 14 |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 2,883 | 162,356 | Python | 30 |
+| 11 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 2,624 | 125,195 | Rust | 30 |
+| 12 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 2,528 | 97,061 | JavaScript | 2 |
+| 13 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 2,261 | 125,856 | Python | 29 |
+| 14 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 2,248 | 159,673 | Python | 30 |
+| 15 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 2,241 | 98,539 | TypeScript | 8 |
+| 16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 2,211 | 293,368 | TypeScript | 30 |
+| 17 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 2,109 | 128,133 | JavaScript | 22 |
+| 18 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 2,105 | 270,526 | Python | 30 |
+| 19 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 2,030 | 219,222 | TypeScript | 30 |
+| 20 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 1,670 | 345,174 |  | 27 |
+| 21 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 1,439 | 214,599 | Python | 27 |
+| 22 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 1,303 | 121,036 | TypeScript | 30 |
+| 23 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 1,291 | 232,403 | TypeScript | 30 |
+| 24 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 1,228 | 134,595 | Rust | 30 |
+| 25 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 1,224 | 160,479 | Rust | 30 |
