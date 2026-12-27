@@ -5,28 +5,28 @@ Data: `data/YYYY/YYYY-MM-DD.json` (public GitHub metadata only). Videos: "Trendi
 
 | # | Repository | Stars this week | Total | Language | days in top 100 (last 30) |
 |---|---|---|---|---|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 374 | 216,149 | TypeScript | 30 |
-| 2 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 231 | 125,762 | Python | 24 |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | 216 | 512,208 | TypeScript | 30 |
-| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 173 | 173,532 | Python | 30 |
-| 5 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 168 | 113,736 | TypeScript | 17 |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 131 | 330,049 | JavaScript | 30 |
-| 7 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 123 | 114,710 | TypeScript | 24 |
-| 8 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 119 | 136,320 | Python | 29 |
-| 9 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 92 | 102,327 | JavaScript | 18 |
-| 10 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 90 | 147,025 |  | 23 |
-| 11 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 89 | 300,968 | TypeScript | 30 |
-| 12 | [mattpocock/skills](https://github.com/mattpocock/skills) | 86 | 358,298 | Shell | 30 |
-| 13 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 73 | 134,054 | JavaScript | 29 |
-| 14 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 71 | 131,477 | Rust | 30 |
-| 15 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 67 | 224,459 | TypeScript | 30 |
-| 16 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 66 | 350,352 |  | 30 |
-| 17 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 66 | 165,428 | Python | 30 |
-| 18 | [obra/superpowers](https://github.com/obra/superpowers) | 65 | 344,302 | Shell | 27 |
-| 19 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 64 | 236,747 | Rust | 30 |
-| 20 | [anthropics/skills](https://github.com/anthropics/skills) | 63 | 212,676 | Python | 19 |
-| 21 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 62 | 167,978 | Rust | 30 |
-| 22 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 58 | 571,358 | Markdown | 7 |
-| 23 | [localsend/localsend](https://github.com/localsend/localsend) | 55 | 106,645 | Dart | 24 |
-| 24 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 48 | 164,367 | Rust | 30 |
-| 25 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 47 | 276,562 | Python | 30 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 599 | 216,372 | TypeScript | 30 |
+| 2 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 426 | 125,953 | Python | 24 |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 312 | 512,298 | TypeScript | 30 |
+| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 262 | 113,828 | TypeScript | 17 |
+| 5 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 231 | 173,586 | Python | 30 |
+| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 216 | 330,131 | JavaScript | 30 |
+| 7 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 182 | 114,767 | TypeScript | 24 |
+| 8 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 177 | 136,378 | Python | 29 |
+| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | 151 | 358,362 | Shell | 30 |
+| 10 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 143 | 147,079 |  | 23 |
+| 11 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 141 | 102,361 | JavaScript | 18 |
+| 12 | [obra/superpowers](https://github.com/obra/superpowers) | 130 | 344,362 | Shell | 27 |
+| 13 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 130 | 301,003 | TypeScript | 30 |
+| 14 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 113 | 131,517 | Rust | 30 |
+| 15 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 104 | 134,086 | JavaScript | 29 |
+| 16 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 99 | 236,780 | Rust | 30 |
+| 17 | [anthropics/skills](https://github.com/anthropics/skills) | 99 | 212,708 | Python | 19 |
+| 18 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 99 | 168,014 | Rust | 30 |
+| 19 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 97 | 350,379 |  | 30 |
+| 20 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 97 | 224,487 | TypeScript | 30 |
+| 21 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 97 | 165,457 | Python | 30 |
+| 22 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 82 | 571,381 | Markdown | 7 |
+| 23 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 80 | 218,776 | Python | 30 |
+| 24 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 80 | 114,550 | JavaScript | 30 |
+| 25 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 78 | 164,397 | Rust | 30 |
